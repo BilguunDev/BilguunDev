@@ -1,204 +1,100 @@
-
 <div align="center">
 
-# Hi, I'm Enkhtur Bilguun 👋
+# Enkhtur Bilguun | Э.Билгүүн
 
-### Software Developer | ICT Educator | Technology Entrepreneur
+### Building practical technology from Mongolia 🇲🇳
 
-**Building Technology from Mongolia 🇲🇳**
+**Software Development · Technology Entrepreneurship · ICT Education**
 
-![AI](https://img.shields.io/badge/Artificial_Intelligence-0D1117?style=for-the-badge)
-![SaaS](https://img.shields.io/badge/SaaS-2563EB?style=for-the-badge)
-![Mining](https://img.shields.io/badge/Mining_Technology-F59E0B?style=for-the-badge)
-![Education](https://img.shields.io/badge/ICT_Education-059669?style=for-the-badge)
+[![MONGOLCORE](https://img.shields.io/badge/MONGOLCORE-Technology-0D9488?style=for-the-badge)](https://mongolcore.com)
+[![Travel With Mongolia](https://img.shields.io/badge/TRAVEL_WITH_MONGOLIA-Explore-2563EB?style=for-the-badge)](https://travelwithmongolia.com)
+[![YouTube](https://img.shields.io/badge/YouTube-Bilguun_Official-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BilguunOneOfficial)
 
-[![Website](https://img.shields.io/badge/MONGOLCORE-Website-0D9488?style=for-the-badge)](https://mongolcore.com)
-[![Travel](https://img.shields.io/badge/Travel_With_Mongolia-Website-2563EB?style=for-the-badge)](https://travelwithmongolia.com)
-[![YouTube](https://img.shields.io/badge/YouTube-Bilguun_Official-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@BilguunOneOfficial)
-
-![Profile Views](https://komarev.com/ghpvc/?username=BilguunDev&color=0d9488&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/BilguunDev?style=flat-square&label=Followers&color=2563EB)
-![Stars](https://img.shields.io/github/stars/BilguunDev?affiliations=OWNER&style=flat-square&color=F59E0B)
+Ulaanbaatar, Mongolia · Open to international collaboration
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-I am a software developer, ICT educator, and technology entrepreneur based in Ulaanbaatar, Mongolia.
+I am an ICT educator, software developer and technology entrepreneur based in Mongolia. I combine software engineering, business management and education to build useful digital products for real-world needs.
 
-My interests focus on building practical digital solutions, integrating artificial intelligence, developing scalable business platforms, and bringing global technology to local markets.
+- **Engineering:** full-stack web applications, databases, deployment, APIs and automation.
+- **Business:** digital products, business software and international tourism technology.
+- **Research:** artificial intelligence, language models and computer vision.
+- **Education:** informatics, algorithms, C++ and practical programming.
 
-- 🇲🇳 Based in Ulaanbaatar, Mongolia
-- 🎓 Bachelor's Degree in Informatics Education
-- 🎓 Master of Business Administration (MBA)
-- 💻 ICT Educator and Software Developer
-- 🚀 Building the MONGOLCORE technology ecosystem
-- 🤖 Exploring AI, APIs, automation and SaaS
-- ⛏️ Interested in digital transformation for the mining industry
-- 🌏 Open to international collaboration
-- 💼 Available for freelance and business projects
+**Education:** Bachelor's degree in Informatics Education · Master of Business Administration (MBA)
 
----
+## Selected work
 
-## 🚀 MONGOLCORE
+| Project | What I am building | Stage |
+| :--- | :--- | :--- |
+| [**TRAVEL WITH MONGOLIA**](https://travelwithmongolia.com) | International travel discovery, multilingual tour content and booking workflows | Live website · ongoing development |
+| [**MONGOLCORE**](https://mongolcore.com) | Digital business solutions, web applications and service integrations | In development |
+| **MONGOLCORE AI** | Multi-model AI application and native-language user experiences | In development |
+| **MONGOLCORE AI Academy** | AI mathematics, neural networks, transformers and practical learning | Planned |
+| **Computer Vision Lab** | Object detection, video analytics and applied AI research | Exploration |
+| **Tokenizer Lab** | Experiments in language processing and tokenization | Research direction |
+| **ICT Education / SchoolRoute Mongolia** | Programming education and student-led practical projects | Teaching / project planning |
 
-### Technology Without Borders
+[**Explore my project portfolio and engineering focus →**](PORTFOLIO.md)
 
-MONGOLCORE is a technology initiative focused on developing and integrating modern digital solutions for businesses, education and individuals.
+Commercial source code remains private. This public profile is a curated overview of my work, research interests and learning journey.
 
-| Area | Focus |
-| --- | --- |
-| Artificial Intelligence | AI integration and intelligent applications |
-| SaaS | Cloud-based business platforms |
-| Web Development | Modern websites and web applications |
-| Mining Technology | Industry digitalization and automation |
-| Business Solutions | CRM, booking and management systems |
-| Education | Programming, algorithms and AI education |
-| API Integration | Connecting global technology services |
-| Open Source | Research, integration and development |
-
-🌐 [Visit MONGOLCORE](https://mongolcore.com)
-
----
-
-## 🛠️ Technologies & Tools
+## Technology toolkit
 
 <div align="center">
 
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-### Backend & Database
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-
-### Infrastructure & Development Tools
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Apple](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
-### Artificial Intelligence & Research Interests
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/Neural_Networks-7C3AED?style=for-the-badge)
-![Transformers](https://img.shields.io/badge/Transformers-F59E0B?style=for-the-badge)
-![API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
----
+## Research and learning
 
-## 🌐 Featured Projects
+| Area | Current interests |
+| :--- | :--- |
+| Artificial intelligence | Neural networks, transformer architecture, tokenization, AI mathematics |
+| Computer vision | Object detection, tracking and privacy-conscious video analytics |
+| Software engineering | System design, secure APIs, deployment, testing and performance |
+| Industry applications | Business automation, tourism technology and mining digitalization |
+| Education | Algorithms, data structures and hands-on AI learning |
 
-| Project | Description | Status |
-| --- | --- | --- |
-| [MONGOLCORE](https://mongolcore.com) | Technology and business solutions ecosystem | In Development |
-| [Travel With Mongolia](https://travelwithmongolia.com) | International travel and booking platform | Live |
-| MONGOLCORE AI | Multi-model AI application platform | In Development |
-| MONGOLCORE AI Academy | AI research and education initiative | Planned |
-| Tokenizer Lab | Tokenization and AI learning tools | Research |
-| Mining Technology | Industrial software and digital solutions | Exploration |
-| SchoolRoute Mongolia | School transportation technology project | Planned |
+## Teaching and knowledge sharing
 
----
+As an ICT educator, I work to connect classroom learning with real-world software development. My focus includes algorithmic thinking, programming fundamentals, student projects and responsible use of AI.
 
-## 🔬 Research & Learning
+Languages: **Mongolian** (native) · **English** (working proficiency) · **Japanese** (intermediate)
 
-- Artificial Intelligence and Mathematics
-- Neural Networks and Deep Learning
-- Transformer Architecture
-- Tokenization and Language Models
-- API Integration and Automation
-- SaaS Architecture
-- Industrial Software
-- Algorithms and Data Structures
-- Digital Business Transformation
-- Open-source Technologies
+## Collaboration
+
+I welcome conversations with developers, researchers, educators, startups and businesses interested in software development, AI integration, business automation and international technology partnerships.
+
+- [MONGOLCORE](https://mongolcore.com) — business and technology
+- [TRAVEL WITH MONGOLIA](https://travelwithmongolia.com) — travel platform
+- [Bilguun Official](https://www.youtube.com/@BilguunOneOfficial) — knowledge sharing
 
 ---
-
-
-## 📊 GitHub Activity
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/BilguunDev?style=for-the-badge&logo=github&color=2563EB)
+**From Mongolia to the World**
 
-![Stars](https://img.shields.io/github/stars/BilguunDev?affiliations=OWNER&style=for-the-badge&color=F59E0B)
+*Learn. Build. Innovate. Share.*
 
-[View My GitHub Contributions](https://github.com/BilguunDev)
-
-</div>
-
-
-
----
-
-## 💼 Open to Work & Collaboration
-
-I am interested in collaborating with developers, startups, researchers and businesses worldwide.
-
-- Web Application Development
-- AI and API Integration
-- SaaS Product Development
-- Business Management Software
-- Tourism Technology
-- Mining Industry Digitalization
-- Educational Technology
-- Open-source Projects
-- International Business Partnerships
-
----
-
-## 🌏 Languages
-
-| Language | Proficiency |
-| --- | --- |
-| Mongolian 🇲🇳 | Native |
-| English 🌐 | Working proficiency |
-| Japanese 🇯🇵 | Intermediate |
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/Follow_Me-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/BilguunDev)
-
-[![MONGOLCORE](https://img.shields.io/badge/MONGOLCORE-mongolcore.com-0D9488?style=for-the-badge)](https://mongolcore.com)
-
-[![YouTube](https://img.shields.io/badge/Subscribe-YouTube-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@BilguunOneOfficial)
-
----
-
-### 🇲🇳 From Mongolia to the World
-
-**Learn. Build. Innovate. Share.**
-
-*Technology creates opportunity. Knowledge creates the future.*
-
-⭐ Thank you for visiting my profile!
+![Followers](https://img.shields.io/github/followers/BilguunDev?style=flat-square&logo=github&label=Followers)
+![Stars](https://img.shields.io/github/stars/BilguunDev?affiliations=OWNER&style=flat-square&label=Stars)
 
 </div>
